@@ -1,22 +1,41 @@
-# Ehtian
+<a href="https://ehtian.dev"><img src="https://fomalhaut.ehtian.dev/banner.webp" width="100%" alt="Ehtian, Fomalhaut's Finest"></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://fomalhaut.ehtian.dev/line.svg?theme=dark"><img src="https://fomalhaut.ehtian.dev/line.svg?theme=light" alt="Whether Fomalhaut is above the horizon in Çanakkale right now"></picture>
+
+<p>
+<a href="https://ehtian.dev"><img src="img/b-site.svg" alt="ehtian.dev"></a>
+<a href="https://ehtian.dev/translation/"><img src="img/b-translations.svg" alt="Translations"></a>
+<a href="https://solshuenshia.com"><img src="img/b-stories.svg" alt="solshuenshia.com"></a>
+</p>
 
 I build things for my own projects: a Spotify client for the terminal, a markup language for writing, Obsidian plugins, a music player and game translations. My stories and worlds are on my site, [solshuenshia.com](https://solshuenshia.com).
 
-## Open source
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="img/h-translations-dark.svg"><img src="img/h-translations-light.svg" alt="Translations"></picture></h2>
 
-- **[sotto](https://github.com/by-ehtian/sotto)**: A Spotify player for the terminal, written in Go. It plays the music itself through Spotify Soloist and can also control the Spotify app or a phone. It has synced lyrics, themes, a command line and an MCP server for AI assistants.
-- **[Mürekkep](https://github.com/by-ehtian/murekkep)**: My own markup language (.mrk). It has a parser, a specification, tests and an editor that runs in the browser. It also has plugins for Obsidian and Sublime Text. [Try the editor](https://ehtian.dev/murekkep/editor.html)
-- **[Spotify Playlist Sync](https://github.com/by-ehtian/spotify-playlist-sync)**: An Obsidian plugin that saves Spotify playlists as separate notes with their cover, name, description and track list. It keeps them updated on a schedule.
-- **[Soleil](https://github.com/by-ehtian/soleil-player)**: A retro-futuristic music player I am building on a Raspberry Pi Zero 2 W. The repository has SoleilOS, the software that runs on it, and the hardware documents.
+<a href="https://github.com/by-ehtian/ur-quan-masters-tr"><img src="img/uqm.webp" width="100%" alt="The Ur-Quan Masters Turkish patch"></a>
 
-### Translations
+Star Control II and MegaMod in Turkish: every race's dialogue, the menus and the planet reports. It also adds Turkish letters to the game's fonts. [Page](https://ehtian.dev/ur-quan-masters-tr/) · [Source](https://github.com/by-ehtian/ur-quan-masters-tr)
 
-- **[Asura's Wrath Turkish Patch](https://github.com/by-ehtian/asuras-wrath-tr)**: A Turkish translation for the Xbox 360 version of the game. The tools that apply the patch are written in Python.
-- **[The Ur-Quan Masters Turkish Patch](https://github.com/by-ehtian/ur-quan-masters-tr)**: A Turkish translation for The Ur-Quan Masters (Star Control II), for both the original game and MegaMod. It covers the dialogue of every race, the menus and the planet reports, and adds Turkish letters to the game's fonts. The tools that build the patch are written in Python.
+<a href="https://github.com/by-ehtian/asuras-wrath-tr"><img src="img/asura.webp" width="100%" alt="Asura's Wrath Turkish patch"></a>
 
-## Closed source
+The Xbox 360 version in Turkish, with the Python tools that apply the patch. [Page](https://ehtian.dev/asuras-wrath-tr/) · [Source](https://github.com/by-ehtian/asuras-wrath-tr)
 
-- **NODACS**: A Counter-Strike style arena plugin for Minecraft 1.21 servers. Two teams (T and CT) face each other on the same map. It covers arena setup, queueing, spectator mode and team chat. Written in Java.
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="img/h-projects-dark.svg"><img src="img/h-projects-light.svg" alt="Projects"></picture></h2>
+
+<a href="https://github.com/by-ehtian/sotto"><img src="img/sotto.webp" width="100%" alt="sotto, a Spotify player for the terminal"></a>
+
+A Spotify player for the terminal. It plays the music itself and can also control the Spotify app or a phone. [Source](https://github.com/by-ehtian/sotto)
+
+<a href="https://github.com/by-ehtian/murekkep"><img src="img/murekkep.webp" width="100%" alt="Mürekkep, a markup language"></a>
+
+My own markup language (.mrk), with a parser, a specification, tests and an editor that runs in the browser. [Try the editor](https://ehtian.dev/murekkep/editor.html) · [Source](https://github.com/by-ehtian/murekkep)
+
+- **[Spotify Playlist Sync](https://github.com/by-ehtian/spotify-playlist-sync)**: An Obsidian plugin that saves Spotify playlists as separate notes and keeps them updated on a schedule.
+- **[Soleil](https://github.com/by-ehtian/soleil-player)**: A retro-futuristic music player I am building on a Raspberry Pi Zero 2 W, with its own software and hardware documents.
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="img/h-closed-dark.svg"><img src="img/h-closed-light.svg" alt="Closed source"></picture></h2>
+
+- **NODACS**: A Counter-Strike style arena plugin for Minecraft 1.21 servers, written in Java.
 - **[solshuenshia.com](https://solshuenshia.com)**: My personal site, built with Astro and bilingual in Turkish and English.
-- **Cardo**: A terminal panel (TUI) that manages the site's content, built on Markdown and git.
-- **Dark Firmament**: Mobile apps written in Flutter. Budget tracks spending, Score keeps score in card and dice games, Shift is a shift work calendar and Garden is a moon gardening calendar with plant care reminders. They are being prepared for Google Play.
+- **Cardo**: A terminal panel that manages the site's content, built on Markdown and git.
+- **Dark Firmament**: Mobile apps written in Flutter: Budget, Score, Shift and Garden. They are being prepared for Google Play.
