@@ -1,6 +1,6 @@
 <a href="https://ehtian.dev"><img src="https://fomalhaut.ehtian.dev/banner.webp" width="100%" alt="Ehtian, Fomalhaut's Finest"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://fomalhaut.ehtian.dev/line.svg?theme=dark"><img src="https://fomalhaut.ehtian.dev/line.svg?theme=light" alt="Whether Fomalhaut is above the horizon in Çanakkale right now"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://fomalhaut.ehtian.dev/line.svg?theme=dark"><img src="https://fomalhaut.ehtian.dev/line.svg?theme=light" alt="Whether Fomalhaut is up right now"></picture>
 
 <p>
 <a href="https://ehtian.dev"><img src="img/b-site.svg" alt="ehtian.dev"></a>

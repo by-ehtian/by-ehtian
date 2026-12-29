@@ -31,18 +31,11 @@ export function fomalhaut(time) {
 export function sky(time) {
   const height = fomalhaut(time);
   const up = height > HORIZON;
-  // It rises and sets once a day, so the next change is always within 24 hours.
-  // Whole minutes, so the printed time stays the same all day.
-  let next = Math.ceil(time / 60000) * 60000;
-  while (fomalhaut(next) > HORIZON === up) next += 60000;
   // The highest it gets from here is about 20 degrees.
   const light = !up ? 0 : height < 7 ? 1 : height < 14 ? 2 : 3;
-  return { height, up, next, light };
+  return { height, up, light };
 }
 
-export function sentence({ up, next }) {
-  const clock = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit' }).format(next);
-  return up
-    ? `Fomalhaut is above the horizon in Çanakkale, sets at ${clock}.`
-    : `Fomalhaut is below the horizon in Çanakkale, rises at ${clock}.`;
+export function sentence({ up }) {
+  return up ? 'Fomalhaut is up.' : 'Fomalhaut has set.';
 }

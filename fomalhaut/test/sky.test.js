@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { siderealTime, altitude, fomalhaut, sky, sentence } from '../sky.js';
+import { siderealTime, altitude, sky, sentence } from '../sky.js';
 import glyphs from '../glyphs.json' with { type: 'json' };
 
 const near = (a, b, d) => assert.ok(Math.abs(a - b) < d, `${a} is not near ${b}`);
@@ -10,11 +10,10 @@ test('sidereal time', () => near(siderealTime(Date.UTC(1987, 3, 10)), 197.693195
 test('altitude of Venus from Washington', () =>
   near(altitude(Date.UTC(1987, 3, 10, 19, 21), 347.3193375, -6.719892, 38.921389, -77.065556), 15.1249, 0.01));
 
-test('the printed time does not wander', () => {
-  const start = Date.UTC(2026, 11, 28, 14);
-  const seen = new Set();
-  for (let s = 0; s < 4 * 3600; s += 37) seen.add(sentence(sky(start + s * 1000)));
-  assert.equal(seen.size, 1);
+// On this evening it sets at 21:51 in Turkey, 18:51 UTC.
+test('the line changes when it sets', () => {
+  assert.equal(sentence(sky(Date.UTC(2026, 11, 29, 18, 45))), 'Fomalhaut is up.');
+  assert.equal(sentence(sky(Date.UTC(2026, 11, 29, 18, 57))), 'Fomalhaut has set.');
 });
 
 test('every hour of a year', () => {
@@ -25,8 +24,7 @@ test('every hour of a year', () => {
     const s = sky(time);
     lights.add(s.light);
     upHours += s.up;
-    assert.ok(s.height < 20.6 && s.next - time <= 86460000 && s.next >= time);
-    assert.equal(fomalhaut(s.next) > -0.567, !s.up);
+    assert.ok(s.height < 20.6);
     for (const ch of sentence(s)) assert.ok(glyphs.chars[ch], `no glyph for "${ch}"`);
   }
   assert.deepEqual([...lights].sort(), [0, 1, 2, 3]);
